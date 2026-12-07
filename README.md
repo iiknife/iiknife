@@ -5,12 +5,12 @@
 ![](https://64.media.tumblr.com/3fc3f43e4fdea8269573f7078c7b9888/fc64dfe582ead904-8e/s400x600/e0fbc1ed3f93fd7c036ad5af51dca1ce4cbbdc39.pnj)
 
 ‎
-*Necesito regalarte **todo***  ──  *Ver que algo se revela **siempre** al final*
+int pls ! i lovelvovovee interacting with fandom mates ^_^ though i'm awkward LOL
+i love making friends tho!
 
-*Un **escudo** de metal te protege a **vos**  ──  A **vos***‎ ‎ ‎ ‎ ‎ ‎‎/*‎ ‎ ‎lyr*
+i have a lot of interests , though i'm mostly either at docks , osc , or smg4 area .
 ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎ ‎  ‎ 
-
-*check rntry / sp 4 more info . . .*
+ships iwc ; most of the times i'm an introject of the pony i'm using : p
 ‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎
 
    ![](https://64.media.tumblr.com/f49a35c33a9fceb284a44797fe7d3fbb/bda8b752119b2997-78/s400x600/2645f9b54a1a8a9a6d734fcaf06804e8b9af2b48.jpg)
