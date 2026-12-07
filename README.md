@@ -10,6 +10,7 @@ i love making friends tho!
 
 i have a lot of interests , though i'm mostly either at docks , osc , or smg4 area .
 ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎ ‎  ‎ 
+
 ships iwc ; most of the times i'm an introject of the pony i'm using : p
 ‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎
 
