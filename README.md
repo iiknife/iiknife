@@ -8,7 +8,7 @@
 int pls ! i lovelvovovee interacting with fandom mates ^_^ though i'm awkward LOL
 i love making friends tho!
 
-i have a lot of interests , though i'm mostly either at docks , osc , or smg4 area .
+isfp-t 4w3 sx 268 Chaotic Evil Melancholic isfp-t 4w3 sx 268 Chaotic Evil Melancholic LVEF 
 ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎ ‎  ‎ 
 
 ships iwc ; most of the times i'm an introject of the pony i'm using : p
