@@ -20,6 +20,12 @@
 <a href="https://selfproclaimedjerk.atabook.org/">新book</a> &nbsp; <a href="https://iiknife.straw.page">strawpage</a><br>
 <a href="https://colormytree.me/2026/01M8PHJT7P4YME3031K82K2X97">color my tree</a>
 <br>
+
+<br>
+</div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=ffffff&center=true&vCenter=true&width=300&height=30&repeat=false&lines=NOMINATIONS"><br>
+<a href="https://github.com/pt-inferno">pt-inferno</a>
 ㅤㅤ
 </th>
 </table>
