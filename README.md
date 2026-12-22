@@ -25,7 +25,7 @@
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=ffffff&center=true&vCenter=true&width=300&height=30&repeat=false&lines=NOMINATIONS"><br>
-<a href="https://github.com/pt-inferno">pt-inferno</a>
+<a href="https://github.com/pt-inferno">pt-inferno</a> <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
 ㅤㅤ
 </th>
 </table>
