@@ -15,6 +15,8 @@
     
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=7bb1c9&center=true&vCenter=true&width=300&height=30&repeat=false&lines=Wallter+/+Eddie+/+Knife"><br>
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=7bb1c9&center=true&vCenter=true&width=300&height=30&repeat=false&lines=%E2%9C%A6+%E2%80%94+he+/+him+%E2%9C%B1+sys"><br>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=7bb1c9&center=true&vCenter=true&width=300&height=30&repeat=false&lines=ISFP-T+4w3+sx268"><br>
+<img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=18&duration=1&pause=100000&color=7bb1c9&center=true&vCenter=true&width=300&height=30&repeat=false&lines=ChaoticEvil+Melancholic+LVEF"><br>
 
 </div>
 <a href="https://selfproclaimedjerk.atabook.org/">新book</a> &nbsp; <a href="https://iiknife.straw.page">strawpage</a><br>
